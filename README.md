@@ -41,7 +41,7 @@ Análisis de datos clínicos y genómicos de 4.535 pacientes con cáncer. Compar
 
 ### [API REST de venta de entradas](https://github.com/pesquinascordero-it/venta-entradas-spring)
 `Java` `Spring Boot` `Maven`
-API REST con control de concurrencia para evitar la sobreventa, verificado con 20 compras simultáneas. Demuestra la inyección de dependencias y los ciclos de vida de los beans (singleton, request, prototype).
+API REST con control de concurrencia con synchronized para evitar la sobreventa. Demuestra la inyección de dependencias y los ciclos de vida de los beans (singleton, request, prototype).
 
 ### [API REST de biblioteca](https://github.com/pesquinascordero-it/biblioteca-api)
 `JavaScript` `Node.js` `HTML` `CSS`
